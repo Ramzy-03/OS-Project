@@ -1,0 +1,8 @@
+programs/c/main
+programs/cpp/main
+*.class
+__pycache__/
+backups/
+workspace/
+reports/
+.env
