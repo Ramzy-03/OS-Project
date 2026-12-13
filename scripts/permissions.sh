@@ -2,7 +2,7 @@
 
 set -euo pipefail
 
-BASE_DIR="$HOME/OS-Project"
+BASE_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 TEST_DIR="$BASE_DIR/workspace/permissions"
 REPORT="$BASE_DIR/reports/permissions_report.txt"
 

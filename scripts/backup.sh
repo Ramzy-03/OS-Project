@@ -2,7 +2,7 @@
 
 set -euo pipefail
 
-BASE_DIR="$HOME/OS-Project"
+BASE_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 WORKSPACE="$BASE_DIR/workspace"
 BACKUPS="$BASE_DIR/backups"
 

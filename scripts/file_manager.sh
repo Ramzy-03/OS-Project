@@ -2,7 +2,7 @@
 
 set -eu
 
-BASE_DIR="$HOME/OS-Project/workspace"
+BASE_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)/workspace"
 
 # Create directories
 mkdir -p "$BASE_DIR"/{documents,images,temp}
