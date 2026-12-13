@@ -1,1 +1,1 @@
-Version from feature A
+Combined version from features A and B
