@@ -57,4 +57,4 @@ File restoration currently supports files backed up from the documents directory
 
 ## AI Assistance
 
-ChatGPT assisted with code generation, explanations, debugging, testing guidance, and documentation. Commands and runtime tests were executed by the student.
+ChatGPT assisted with code generation and documentation. Commands and runtime tests were executed by the student.
