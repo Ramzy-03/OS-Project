@@ -11,6 +11,12 @@ mkdir -p "$BASE_DIR"/{documents,images,temp}
 touch "$BASE_DIR/documents/notes.txt"
 touch "$BASE_DIR/temp/test.txt"
 
+# Initialize sample text if the file is empty
+if [[ ! -s "$BASE_DIR/documents/notes.txt" ]]; then
+    printf '%s\n' Linux Ubuntu Bash Linux Git Ubuntu \
+        > "$BASE_DIR/documents/notes.txt"
+fi
+
 # Change working directory
 cd "$BASE_DIR" || exit 1
 
